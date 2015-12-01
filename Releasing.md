@@ -26,4 +26,12 @@ The `Makefile` in the project root is an attempt to automagic things. It is inco
 
     `python setup.py sdist bdist_wheel upload -r pypi`
 
+1. Update github pages:
+
+    ```
+    make gh-docs
+    git push origin gh-pages
+    git checkout master
+    ```
+
 1. Hokey Pokey!
