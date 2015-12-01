@@ -1,0 +1,29 @@
+The `Makefile` in the project root is an attempt to automagic things. It is incomplete and doesn't totally work. Instead:
+
+1. Change version. For example, to move to `0.0.5`:
+
+    `sed -i -e "s/__version__ =.*/__version__ = '0.0.5'/" planet/__init__.py`
+
+1. Update `CHANGES.txt` to highlight relevant changes. To get a list from the most recent tag, for example 0.0.4:
+
+    `git log --oneline --no-merges 0.0.4..master`
+
+1. Commit updates from previous steps and tag and push
+
+    ```
+    git commit -m "release version x.y.z" .
+    git tag x.z.z
+    git push --follow-tags origin master
+    ```
+
+1. Build release stuff
+
+    `make pex docs-zip`
+
+1. Create github release and upload binaries from zip: https://help.github.com/articles/creating-releases/
+
+1. Publish to pypi (assumes `.pypirc` configured)
+
+    `python setup.py sdist bdist_wheel upload -r pypi`
+
+1. Hokey Pokey!
