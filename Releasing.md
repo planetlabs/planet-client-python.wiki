@@ -2,7 +2,7 @@ The `Makefile` in the project root is an attempt to automagic things. It is inco
 
 1. Change version. For example, to move to `0.0.5`:
 
-    `sed -i -e "s/__version__ =.*/__version__ = '0.0.5'/" planet/__init__.py`
+    `sed -i -e "s/__version__ =.*/__version__ = '0.0.5'/" planet/api/__init__.py`
 
 1. Update `CHANGES.txt` to highlight relevant changes. To get a list from the most recent tag, for example 0.0.4:
 
@@ -17,6 +17,9 @@ The `Makefile` in the project root is an attempt to automagic things. It is inco
     ```
 
 1. Build release stuff
+
+    Install pex and sphinx
+    `pip install pex sphinx`
 
     `make pex docs-zip`
 
