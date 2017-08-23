@@ -27,6 +27,20 @@ The `Makefile` in the project root is an attempt to automagic things. It is inco
 
 1. Publish to pypi (assumes `.pypirc` configured)
 
+    Upgrade setuptools to the latest version `pip install setuptools --upgrade`
+
+    Your `~/.pypirc` file should look like this:
+
+    ```
+    [distutils]
+    index-servers =
+        pypi
+    
+    [pypi]
+    username: your username
+    password: your password
+    ```
+
     `python setup.py sdist bdist_wheel upload -r pypi`
 
 1. Update github pages:
