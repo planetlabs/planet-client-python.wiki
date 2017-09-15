@@ -43,6 +43,10 @@ The `Makefile` in the project root is an attempt to automagic things. It is inco
 
     `python setup.py sdist bdist_wheel upload -r pypi`
 
+    Check on the released version in pypi.
+
+    https://pypi.python.org/pypi/planet
+
 1. Update github pages:
 
     ```
