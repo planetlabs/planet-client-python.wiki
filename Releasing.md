@@ -55,4 +55,6 @@ The `Makefile` in the project root is an attempt to automagic things. It is inco
     git checkout master
     ```
 
+    https://planetlabs.github.io/planet-client-python/
+
 1. Hokey Pokey!
