@@ -13,17 +13,17 @@ A `Makefile` is provided to automate some tasks:
 
 ## Install a branch for testing
 
-A handy means of installing a branch is:
+A handy means of installing a branch or tag is:
 
-`pip install https://github.com/planetlabs/planet-client-python/archive/v1.zip`
+`pip install https://github.com/planetlabs/planet-client-python/archive/<branch-or-tag>.zip`
 
 Similarly, this can be done using [pipsi](https://github.com/mitsuhiko/pipsi) like:
 
-`pipsi install https://github.com/planetlabs/planet-client-python/archive/v1.zip#egg=planet`
+`pipsi install https://github.com/planetlabs/planet-client-python/archive/master.zip#egg=planet`
 
 With virtualenvwrapper's [https://virtualenvwrapper.readthedocs.io/en/latest/command_ref.html#mktmpenv](mktmpenv), testing out a new version is as simple as:
 
-`mktmpenv && pip install https://github.com/planetlabs/planet-client-python/archive/v1.zip`
+`mktmpenv && pip install https://github.com/planetlabs/planet-client-python/archive/master.zip`
 
 When the environment is deactivated, it is destroyed leaving only wheels in your cache.
 
