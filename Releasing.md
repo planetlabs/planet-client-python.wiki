@@ -15,6 +15,20 @@ The `Makefile` in the project root is an attempt to automagic things. It is inco
     git tag x.z.z
     git push --follow-tags origin master
     ```
+1. Install requirements
+
+    The application dependencies are necessary to build the documentation.
+    `pip install -r requirements.txt`
+
+    If you have issues and/or conflicts, consider setting up a clean virtualenv.
+
+1. Set up PYTHONPATH
+
+    You might need to update your PYTHONPATH if you happen to get errors like:
+    `ImportError: No module named planet`
+
+    Assuming you are in the project root directory, you can do:
+    `export PYTHONPATH=$(pwd):$PYTHONPATH`
 
 1. Build release stuff
 
